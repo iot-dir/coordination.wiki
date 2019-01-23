@@ -1,5 +1,15 @@
 List of IoT standards related meetings. All times in UTC.
 
-| Group name     | Time               | Recurring  | Last update |
-|----------------|--------------------|------------|-------------|
-| Test           | Wed 16:00 - 17:00  | Weekly     | 23.1.2019   |
+| Group name | Time              | Duration | Recurring              | Last update |
+|------------|-------------------|----------|------------------------|-------------|
+| CBOR       | Wed 1800Z         | 1 h      | Bi-Weekly (odd weeks)  |  2019-01-23 |
+| CORE       | Wed 1600Z         | 1 h      | Bi-Weekly (even weeks) |  2019-01-23 |
+| WISHI      | Thu 1500Z         | 1.5 h    | irregularly            |  2019-01-23 |
+
+* CBOR:  IETF CBOR WG Virtual Interims
+* CORE:  IETF CORE WG Virtual Interims
+* WISHI:  IRTF T2TRG WISHI calls (Work on IoT Semantic/Hypermedia Interoperability)
+* OMA DMSE:
+* IPSO:
+* OneDM:
+
