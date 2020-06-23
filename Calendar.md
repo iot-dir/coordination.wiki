@@ -10,6 +10,7 @@ Recurring meetings
 | OMA IPSO         | Thu 1500Z         | 1h       | Weekly                 |  2019-05-07 |
 | OMA DMSE         | Mon 1330Z          | 1h       | Weekly                 |  2019-05-07 |
 | OneDM            | Fri 1400Z         | 1h       | Weekly                 |  2019-05-07 |
+| NTIA SBOM        | Wed 1200PDT       | 1h       | Weekly                 | 2020-06-23 |
 
 * IETF CBOR:  IETF CBOR WG Virtual Interims
 * IETF CORE:  IETF CORE WG Virtual Interims
@@ -17,3 +18,4 @@ Recurring meetings
 * OMA DMSE: OMA SpecWorks Device Management and Service Enablement (LwM2M)
 * OMA IPSO: OMA SpecWorks IPSO WG
 * OneDM: One Data Model
+* NTIA SBOM - https://www.ntia.gov/sbom
